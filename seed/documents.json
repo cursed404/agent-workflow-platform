@@ -1,0 +1,89 @@
+[
+  {
+    "key": "enterprise-sla-policy-v1-2",
+    "title": "SLA-политика для корпоративных клиентов",
+    "source": "kb://policies/enterprise-sla/v1.2",
+    "category": "support_policy",
+    "version": "v1.2",
+    "body": "Для корпоративных клиентов первый ответ дается в течение 60 минут по инцидентам Severity 1 и в течение 4 рабочих часов по инцидентам Severity 2. Сервисные кредиты начинаются после 90 минут недоступности. Эскалации разбираются на следующий рабочий день. Руководители поддержки раз в неделю смотрят запросы на исключения.",
+    "tags": ["sla", "enterprise", "support"],
+    "attributes": {
+      "owner": "support-operations",
+      "document_type": "policy"
+    },
+    "published_at": "2025-10-03T09:00:00Z"
+  },
+  {
+    "key": "enterprise-sla-policy",
+    "title": "SLA-политика для корпоративных клиентов",
+    "source": "kb://policies/enterprise-sla/v1.3",
+    "category": "support_policy",
+    "version": "v1.3",
+    "body": "Для корпоративных клиентов первый ответ дается в течение 30 минут по инцидентам Severity 1 и в течение 2 рабочих часов по инцидентам Severity 2. Сервисные кредиты начинаются после 45 минут недоступности. Критические эскалации разбираются в течение четырех часов. Руководители поддержки ежедневно смотрят запросы на исключения и фиксируют все исключения в инцидентной системе.",
+    "tags": ["sla", "enterprise", "support"],
+    "attributes": {
+      "owner": "support-operations",
+      "document_type": "policy"
+    },
+    "published_at": "2025-10-18T09:00:00Z",
+    "previous_document_key": "enterprise-sla-policy-v1-2"
+  },
+  {
+    "key": "support-handbook-sla-summary",
+    "title": "Справочник поддержки: краткая памятка по SLA",
+    "source": "kb://handbooks/support/sla-summary",
+    "category": "support_article",
+    "version": "v1.0",
+    "body": "Для критических инцидентов корпоративных клиентов используйте цель в 60 минут на первый ответ. Кредиты начинаются после 90 минут простоя. Разбор эскалации можно перенести на следующий рабочий день, если договор не требует иного.",
+    "tags": ["handbook", "sla", "support"],
+    "attributes": {
+      "owner": "support-enablement",
+      "document_type": "support_article",
+      "linked_policy_key": "enterprise-sla-policy"
+    },
+    "published_at": "2025-10-07T09:00:00Z"
+  },
+  {
+    "key": "password-reset-control-standard",
+    "title": "Стандарт контроля сброса пароля",
+    "source": "kb://security/password-reset-standard",
+    "category": "security_policy",
+    "version": "v3.1",
+    "body": "Сброс пароля требует проверки через второй фактор или подтвержденного обратного звонка из службы поддержки. Общие почтовые ящики нельзя использовать для подтверждения личности. Для рискованных сбросов нужна запись в журнале аудита и уведомление менеджера. Временные коды обхода истекают через 15 минут.",
+    "tags": ["security", "password-reset", "identity"],
+    "attributes": {
+      "owner": "security-governance",
+      "document_type": "policy"
+    },
+    "published_at": "2025-10-14T11:30:00Z"
+  },
+  {
+    "key": "password-reset-faq",
+    "title": "Частые вопросы по операциям сброса пароля",
+    "source": "kb://security/password-reset-faq",
+    "category": "security_article",
+    "version": "v2.0",
+    "body": "Сотрудники службы поддержки должны проверить подключение второго фактора перед сбросом пароля. Если пользователь не проходит такую проверку, кейс надо передать в команду управления доступом. Временные коды обхода должны жить недолго и полностью логироваться.",
+    "tags": ["security", "password-reset", "helpdesk"],
+    "attributes": {
+      "owner": "identity-operations",
+      "document_type": "article",
+      "linked_policy_key": "password-reset-control-standard"
+    },
+    "published_at": "2025-10-16T15:00:00Z"
+  },
+  {
+    "key": "identity-access-baseline",
+    "title": "Базовый стандарт доступа и идентификации",
+    "source": "kb://security/identity-access-baseline",
+    "category": "security_policy",
+    "version": "v2.4",
+    "body": "Workflow управления доступом должны сохранять аудитируемость, работать по принципу минимальных прав и требовать ручное подтверждение для привилегированных действий во внешних системах. Исключения нужно логировать вместе с подтверждением, обоснованием и датой окончания.",
+    "tags": ["security", "identity", "approval"],
+    "attributes": {
+      "owner": "security-governance",
+      "document_type": "policy"
+    },
+    "published_at": "2025-10-09T10:15:00Z"
+  }
+]

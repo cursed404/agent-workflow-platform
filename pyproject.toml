@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentops-knowledge-workflow-platform"
+version = "0.1.0"
+description = "Production-style backend platform for agentic knowledge workflows."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "alembic>=1.13.2",
+  "fastapi>=0.115.0",
+  "httpx>=0.27.2",
+  "kafka-python>=2.0.2",
+  "langgraph>=0.2.39",
+  "prometheus-client>=0.20.0",
+  "pydantic>=2.9.2",
+  "pydantic-settings>=2.6.0",
+  "psycopg[binary]>=3.2.3",
+  "python-multipart>=0.0.12",
+  "redis>=5.1.1",
+  "sqlalchemy>=2.0.36",
+  "structlog>=24.4.0",
+  "tenacity>=9.0.0",
+  "uvicorn[standard]>=0.32.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.13.0",
+  "pytest>=8.3.3",
+  "pytest-cov>=6.0.0",
+  "ruff>=0.8.6",
+]
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.setuptools.package-data]
+app = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "ASYNC", "RUF"]
+ignore = ["B008", "E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/application/retrieval.py" = ["RUF001"]
+"app/application/tools.py" = ["RUF001", "RUF003"]
+"app/application/workflow_service.py" = ["RUF003"]
+"app/application/graph.py" = ["RUF001", "RUF003"]
+"app/application/llm.py" = ["RUF001"]
+"tests/integration/test_api_e2e.py" = ["RUF001"]
+"tests/unit/test_tool_execution.py" = ["RUF001"]
+
+[tool.mypy]
+python_version = "3.12"
+plugins = []
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+ignore_missing_imports = true
+check_untyped_defs = true
+namespace_packages = true
+explicit_package_bases = true
+mypy_path = "."

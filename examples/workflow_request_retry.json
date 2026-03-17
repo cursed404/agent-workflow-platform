@@ -1,0 +1,7 @@
+{
+  "request_text": "Найди актуальную SLA-политику для корпоративных клиентов, кратко опиши отличия от прошлой версии и создай черновик тикета, если статья устарела.",
+  "submitted_by": "examples.retry",
+  "metadata": {
+    "simulate_transient_failure": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": "vendor-offboarding-playbook",
+  "title": "Плейбук по отключению вендоров",
+  "source": "kb://security/vendor-offboarding-playbook",
+  "category": "security_article",
+  "version": "v1.0",
+  "body": "Вендора нужно убрать из SSO-групп в течение четырех часов после завершения контракта. Команда безопасности отвечает за чеклист и сбор подтверждающих материалов.",
+  "tags": ["vendor", "offboarding", "sso"],
+  "attributes": {
+    "owner": "security-operations",
+    "document_type": "article"
+  },
+  "published_at": "2025-10-21T10:00:00Z"
+}

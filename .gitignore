@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+dist/
+build/
+*.pyc
+*.egg-info/
+.env
+*.db
+prometheus_data/
+grafana_data/

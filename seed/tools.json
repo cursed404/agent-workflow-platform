@@ -1,0 +1,17 @@
+[
+  {
+    "name": "knowledge_article_lookup",
+    "description": "Находит актуальную версию статьи или политики и сравнивает ее с прошлой редакцией.",
+    "requires_approval": false
+  },
+  {
+    "name": "ticket_creation",
+    "description": "Создает черновик тикета в локальной системе тикетов.",
+    "requires_approval": true
+  },
+  {
+    "name": "policy_review_request",
+    "description": "Создает тестовый запрос на проверку политики, если нужного покрытия не хватает.",
+    "requires_approval": true
+  }
+]
